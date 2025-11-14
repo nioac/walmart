@@ -80,7 +80,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Carregar dados de pedidos
-orders_df = pd.read_csv('orders.csv')
+orders_df = pd.read_csv('data/csv/orders.csv')
 orders_df['date'] = pd.to_datetime(orders_df['date'])
 orders_df['hour'] = orders_df['delivery_hour']
 

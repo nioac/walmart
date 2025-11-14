@@ -36,11 +36,11 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Carregamento dos datasets
-orders_df = pd.read_csv('orders.csv')
-drivers_df = pd.read_csv('drivers_data.csv')
-customers_df = pd.read_csv('customers_data.csv')
-products_df = pd.read_csv('products_data.csv')
-missing_items_df = pd.read_csv('missing_items_data.csv')
+orders_df = pd.read_csv('data/csv/orders.csv')
+drivers_df = pd.read_csv('data/csv/drivers_data.csv')
+customers_df = pd.read_csv('data/csv/customers_data.csv')
+products_df = pd.read_csv('data/csv/products_data.csv')
+missing_items_df = pd.read_csv('data/csv/missing_items_data.csv')
 
 # Informações básicas dos datasets
 print("Dimensões dos datasets:")
