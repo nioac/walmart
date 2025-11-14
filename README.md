@@ -71,12 +71,19 @@ walmart-fraud-detection/
 │   ├── CodeBlock.tsx               # Blocos de código
 │   ├── MetricCard.tsx              # Cards de métricas
 │   └── Sidebar.tsx                 # Menu lateral
-├── 📊 dados/                        # Datasets do projeto
-│   ├── orders.csv                  # Dados de pedidos
-│   ├── drivers_data.csv            # Dados de motoristas
-│   ├── missing_items_data.csv      # Itens perdidos
-│   ├── products_data.csv           # Dados de produtos
-│   └── customers_data.csv          # Dados de clientes
+├── 📊 data/
+│   ├── csv/                        # Datasets prontos para análise
+│   │   ├── orders.csv              # Dados de pedidos
+│   │   ├── drivers_data.csv        # Dados de motoristas
+│   │   ├── missing_items_data.csv  # Itens perdidos
+│   │   ├── products_data.csv       # Dados de produtos
+│   │   └── customers_data.csv      # Dados de clientes
+│   └── excel/                      # Versões em Excel dos datasets
+│       ├── orders.xlsx
+│       ├── drivers_data.xlsx
+│       ├── missing_items_data.xlsx
+│       ├── products_data.xlsx
+│       └── customers_data.xlsx
 ├── 🌐 demo.html                     # Versão standalone do projeto
 ├── ⚙️ Arquivos de configuração
 │   ├── package.json                # Dependências do projeto
@@ -84,10 +91,19 @@ walmart-fraud-detection/
 │   ├── tailwind.config.js          # Configuração Tailwind
 │   ├── next.config.js              # Configuração Next.js
 │   └── postcss.config.js           # Configuração PostCSS
-└── 📚 Documentação/                 # Documentos do projeto
-    ├── Página 1.docx - Página 12.docx
-    └── README.md                   # Este arquivo
+├── 📚 docs/
+│   ├── HOSPEDAGEM.md               # Guia de publicação
+│   └── relatorios/                 # Relatórios e materiais de apoio
+│       ├── Pagina_01.docx - Pagina_12.docx
+└── README.md                       # Este arquivo
 ```
+
+## 🗂️ Organização dos Arquivos
+
+- **data/csv**: versão padronizada dos datasets em formato CSV, pronta para análises rápidas ou carregamento no dashboard.
+- **data/excel**: cópias em Excel dos mesmos datasets, facilitando consultas manuais ou apresentações executivas.
+- **docs/HOSPEDAGEM.md**: instruções de infraestrutura e deploy consolidada em um único local.
+- **docs/relatorios**: coleção de relatórios e documentos de apoio utilizados no projeto, nomeados de forma sequencial para simplificar a navegação.
 
 ## 📈 Funcionalidades
 
@@ -167,11 +183,11 @@ O projeto utiliza 5 datasets principais:
 
 | Dataset | Descrição | Registros |
 |---------|-----------|-----------|
-| **orders.csv** | Dados de pedidos e entregas | ~10,000 |
-| **drivers_data.csv** | Informações dos motoristas | ~500 |
-| **customers_data.csv** | Dados dos clientes | ~5,000 |
-| **products_data.csv** | Catálogo de produtos | ~2,000 |
-| **missing_items_data.csv** | Itens perdidos/roubados | ~300 |
+| **data/csv/orders.csv** | Dados de pedidos e entregas | ~10,000 |
+| **data/csv/drivers_data.csv** | Informações dos motoristas | ~500 |
+| **data/csv/customers_data.csv** | Dados dos clientes | ~5,000 |
+| **data/csv/products_data.csv** | Catálogo de produtos | ~2,000 |
+| **data/csv/missing_items_data.csv** | Itens perdidos/roubados | ~300 |
 
 ## 🔬 Metodologia
 
